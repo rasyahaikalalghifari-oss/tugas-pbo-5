@@ -1,0 +1,137 @@
+<!DOCTYPE html> <!-- Mendefinisikan tipe dokumen HTML5 -->
+<html lang="id"> <!-- Elemen utama halaman, dengan bahasa Indonesia -->
+ 
+<head>
+  <meta charset="UTF-8"> <!-- Set karakter encoding ke UTF-8 -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Responsif untuk perangkat mobile -->
+  <title>Rumah Sakit</title> <!-- Judul tab browser -->
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;700&display=swap" rel="stylesheet"> <!-- Import font Poppins -->
+
+  <!-- Feather Icons -->
+  <script src="https://unpkg.com/feather-icons"></script> <!-- Library ikon Feather -->
+
+  <link rel="stylesheet" href="dia 11.css"> <!--Link ke file CSS eksternal-->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- ==================== Navbar ==================== -->
+  <nav class="navbar"> <!-- Navbar utama -->
+    <a href="#" class="navbar-logo">Rumah Sakit</a> <!-- Logo atau nama merek -->
+
+    <div class="navbar-nav"> <!-- Navigasi halaman -->
+      <a href="Home.html">Home</a> <!-- Link ke halaman Home -->
+      <a href="Tentang Kami.html">Tentang Kami</a> <!-- Link ke halaman Tentang Kami -->
+      <a class="tombol" href="Layanan.html">Layanan</a> <!-- Link ke halaman Layanan -->
+      <a href="Kontak.html">Kontak</a> <!-- Link ke halaman Kontak -->
+      <a href="Raisya.html">Biodata</a> <!-- Link ke halaman Biodata -->
+    </div>
+  </nav>
+
+  <!-- ==================== Formulir ==================== -->
+    <div class="Formulir"> <!-- Container formulir -->
+    <h1 style="text-transform: uppercase; text-align:center;">
+      Formulir Pendaftaran Pasien <!-- Judul utama formulir -->
+    </h1>
+    <script>
+      var yakin = confirm("apakah kamu yakin tidak membuka from ini");
+       if (yakin){
+        window.location = "https://www.tiktok.com/id-ID/";
+       } else{
+        document.write("");
+       }
+    </script>
+    <!-- Form input -->
+     <form id="FormSaya">
+      <!-- <label>Nama Kamu:</label> -->
+      <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "Nama lengkap" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+    <form>
+      <input type="text" id="saya" required>
+        
+    <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "umur" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="text" id="umur" required>
+     <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "no hp" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="text" id="no_hp" required>
+     <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "riwayat penyakit" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="text" id="riwayat_penyakit" required>
+     <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "tanggal lahir" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="date" id="tanggal_lahir" required>
+     <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "NIK" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="number" id="NIK" required>
+       <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "alamat" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>
+      <input type="text" id="alamat" required>
+     <script>
+        var nama = prompt("Apa yang Mau Kamu Minta ?", "pesan" );
+        document.write("<p><b>"+ nama +"</b></p>");
+    </script>  
+      <input type="text" id="pesan" required>
+      <button type="submit">Kirim</button>
+     </form>
+     <!-- Form dengan ID 'formPasien' -->
+
+  </div>
+
+  <!-- ==================== Hasil Output ==================== -->
+  <div id="gatau" style="display:none;"></div> <!-- Container untuk menampilkan hasil input -->
+
+  <!-- ==================== Script JavaScript ==================== -->
+  <script>
+    const form = document.getElementById("FormSaya"); // Ambil elemen form
+    const hasil = document.getElementById("gatau"); // Ambil elemen hasil
+    
+    form.addEventListener("submit", function(dahtau) {
+      dahtau.preventDefault(); // Mencegah halaman reload saat form disubmit
+
+      // Ambil nilai dari semua input
+      const aku = document.getElementById("saya").value;
+      const umur = document.getElementById("umur").value;
+      const no_hp = document.getElementById("no_hp").value;
+      const riwayat_penyakit = document.getElementById("riwayat_penyakit").value;
+      const tanggal_lahir = document.getElementById("tanggal_lahir").value;
+      const NIK = document.getElementById("NIK").value;
+      const alamat = document.getElementById("alamat").value;
+      const pesan = document.getElementById("pesan").value;
+
+      // Tampilkan data dalam elemen hasil
+      hasil.style.display = "block"; // Tampilkan elemen yang awalnya disembunyikan
+      hasil.innerHTML = `
+        <h2>DATA PRIBADI</h2>
+        <b><p>nama :</b>${aku}</p> 
+        <b><p>umur : </b>${umur}</p> 
+        <b><p>no hp : </b>${no_hp}</p> 
+        <b><p>riwayat penyakit : </b>${riwayat_penyakit}</p> 
+        <b><p>tanggal_lahir :</b>${tanggal_lahir}</p> 
+        <b><p>NIK : </b>${NIK}</p> 
+        <b><p>alamat :</b>${alamat}</p> 
+        <b><p>pesan : </b>${pesan}</p> 
+      `;
+    });
+  </script>
+
+
+</body>
+</html>
